@@ -55,8 +55,8 @@ importers:
         version: 4.5.7(@types/react@19.2.14)(immer@11.1.4)(react@19.2.4)
     devDependencies:
       '@ionify/ionify':
-        specifier: 0.1.7
-        version: 0.1.7
+        specifier: 0.1.8
+        version: 0.1.8
       '@types/lodash':
         specifier: ^4.17.21
         version: 4.17.23
@@ -341,8 +341,8 @@ packages:
     peerDependencies:
       react-hook-form: ^7.0.0
 
-  '@ionify/ionify@0.1.7':
-    resolution: {integrity: sha512-K9ERlhgO8IjvZozpjUaoKiI44uJquZpKM4IK5mp/IyAp6h8MS0gfqIo1muBCB7hTUslInRGyfUEvtPZvZZB3gw==}
+  '@ionify/ionify@0.1.8':
+    resolution: {integrity: sha512-O0KdvhfbCpc+3ZQXJZqvVhtRim4U0CncxMJpvTIEqEQ3gsW99g3iXUnYKos0USnqQmCfKBpmqYeHz5bmYqTnFA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1376,7 +1376,7 @@ snapshots:
     dependencies:
       react-hook-form: 7.71.1(react@19.2.4)
 
-  '@ionify/ionify@0.1.7':
+  '@ionify/ionify@0.1.8':
     dependencies:
       '@swc/core': 1.15.24
       chalk: 5.6.2

@@ -13,7 +13,7 @@
     "@types/lodash": "^4.17.21",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
-    "@ionify/ionify": "0.1.7",
+    "@ionify/ionify": "0.1.8",
     "playwright": "^1.58.2",
     "react-refresh": "^0.18.0",
     "typescript": "^5.6.3",
