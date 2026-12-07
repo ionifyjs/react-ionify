@@ -32,12 +32,12 @@ export function Dialog({
 export function DialogTrigger({
   children,
 }: {
-  children: React.ReactElement;
+  children: React.ReactElement<{ onClick?: React.MouseEventHandler }>;
 }) {
   const { open, setOpen } = useDialogContext();
   return React.cloneElement(children, {
-    onClick: (e: any) => {
-      children.props.onClick?.(e);
+    onClick: (event: React.MouseEvent) => {
+      children.props.onClick?.(event);
       setOpen(!open);
     },
   });

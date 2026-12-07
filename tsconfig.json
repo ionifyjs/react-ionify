@@ -14,5 +14,5 @@
       "@core/*": ["./core/*"]
     }
   },
-  "include": ["src", "core"]
+  "include": ["src", "core", "ionify.config.ts"]
 }

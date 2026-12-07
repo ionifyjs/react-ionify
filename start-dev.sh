@@ -1,3 +1,4 @@
-#!/bin/bash
-cd /Users/khaledsalem/Projects/react-basic
-exec /Users/khaledsalem/Projects/Ionify/dist/cli/index.js dev
+#!/bin/sh
+set -eu
+cd -- "$(dirname -- "$0")"
+exec npm run dev -- "$@"

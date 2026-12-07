@@ -1,10 +1,11 @@
 /// <reference types="vite/client" />
 
-// Phase 5.4.3: Global declarations for Ionify
+// Globals declared by ionify.config.ts.
 declare global {
   // Define custom globals
   const __APP_VERSION__: string;
   const __API_URL__: string;
+  const __APP_MODE__: string;
 
   // Extend ImportMetaEnv for Ionify env variables
   interface ImportMetaEnv {
